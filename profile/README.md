@@ -1,1 +1,6 @@
-![Energetic – Parallel SQL Execution](../0967b2ba6ce650321199c9fb74533a0aa10ff0f48b58973ec648519051157e54.png)
+<!-- markdownlint-disable MD025 -->
+# Why Energetic?
+
+## *Because DB query cache can be empty (frequent updates) or even unavailable (e.g. in Galera clusters)*
+
+![Energetic – Parallel SQL Execution](../media/energetic-in-a-nutshell.png)
