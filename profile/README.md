@@ -17,4 +17,4 @@
 
     With it you can collect samples of queries and process them into custom schedule.
 
-3. For benchmarking use module: [`energetic/m2-energetic-benchamrk`](https://github.com/EnergeticSQL/m2-energetic-benchamrk)
+3. For benchmarking use module: [`energetic/m2-energetic-benchmark`](https://github.com/EnergeticSQL/m2-energetic-benchmark)
